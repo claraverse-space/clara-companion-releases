@@ -1,0 +1,1 @@
+# Clara Companion Releases\n\nPublic release binaries for [Clara Companion](https://github.com/claraverse-space/ClaraVerse-Scarlet).\n\n## Install\n\n```bash\ncurl -fsSL https://gist.githubusercontent.com/claraverse-space/87a840d4a462c2787ce958691fa267b4/raw/install.sh | bash\n```
